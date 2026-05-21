@@ -1,0 +1,60 @@
+Algoritmo sin_titulo
+	Definir id, nom, user1, contra1, user2, contra2, user3, contra3, u, c Como Caracter
+	Definir est, k, IMC Como Real
+	user1="Pepito"
+	contra1="12345"
+	user2="Pedro"
+	contra2="54321"
+	user3="Papo"
+	contra3="67890"
+	Escribir "Ingrese el usuario"
+	Leer u
+	Escribir "Ingrese su contraseña"
+	Leer c
+	Si (u == user1 y contra1 == c o u == user2 y contra2 == c o u == user3 y contra3 == c) Entonces
+		Escribir "Ingrese su identificación"
+		Leer id
+		Escribir "Ingrese nombre completo"
+		Leer nom
+		
+		Escribir "Ingrese estatura del paciente"
+		Leer est
+		Escribir "Ingrese peso del paciente en Kg"
+		Leer k
+		
+		IMC = (k / (est * est))
+		
+		Imprimir "**********************************************"
+		Imprimir "*************Datos del paciente***************"
+		Imprimir "**********************************************"
+		Imprimir "Identificacion del paciente: ", id
+		Imprimir "Paciente: ", nom
+		Imprimir "Estatura: ", est, "m"
+		Imprimir "Peso: ", k, "Kg"
+		
+		Imprimir "**********************************************"
+		Imprimir "Resultado del IMC: ", IMC
+		Imprimir "**********************************************"
+		Si (IMC < 18.5) Entonces
+			Imprimir " Su peso es inferior al normal "
+		Fin Si
+		Si (IMC > 18.5 y IMC < 24.9) Entonces
+			Imprimir "Su peso es normal"
+		FinSi
+		Si (IMC > 25.0 y IMC < 29.9) Entonces
+			Imprimir "Esta en Sobrepeso"
+		FinSi
+		Si (IMC > 30.0 y IMC < 34.9) Entonces
+			Imprimir "Esta en obesidad grado I"
+		FinSi
+		Si (IMC > 35.0 y IMC < 39.9) Entonces
+			Imprimir "Esta en obesidad grado II"
+		FinSi
+		Si (IMC > 40.0) Entonces
+			Imprimir "Esta en obesidad grado III"
+		FinSi
+	SiNo
+		Imprimir "Usted no esta permitido entrar al sistema"
+	Fin Si
+FinAlgoritmo
+
